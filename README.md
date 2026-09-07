@@ -73,3 +73,16 @@ src/
         ├── how-it-works.tsx
         └── timeline.tsx
 ```
+
+---
+
+## Support
+
+Questions or issues? We're here to help:
+
+- **Issues:** https://github.com/shaileshai/LoanIQ_AI-Credit-Score/issues
+- **Discussions:** https://github.com/shaileshai/LoanIQ_AI-Credit-Score/discussions
+
+---
+
+Made with ❤️ by Shailesh
