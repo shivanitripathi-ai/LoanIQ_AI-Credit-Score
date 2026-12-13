@@ -1,5 +1,19 @@
 'use server';
 
+import {explainCreditDecision} from '@/ai/flows/explain-credit-decision';
+import type {ExplainCreditDecisionInput, ExplainCreditDecisionOutput} from '@/ai/flows/explain-credit-decision';
+
+/**
+ * Explains a simulated credit decision in plain language using the
+ * LLM explainability flow. Called from the dashboard after the
+ * agent pipeline produces a decision.
+ */
+export async function getDecisionExplanation(
+  input: ExplainCreditDecisionInput
+): Promise<ExplainCreditDecisionOutput> {
+  return explainCreditDecision(input);
+}
+
 export async function getPolicyUpdate() {
   // Mock implementation for demo purposes
   return {

@@ -24,6 +24,7 @@ CreditIntel.AI uses an **agentic AI architecture** where specialized agents coll
 
 - **Multi-Agent Workflow** — Animated visualization of the agent pipeline processing credit applications
 - **Interactive Dashboard** — Real-time scoring demo with live agent status
+- **LLM Decision Explainer** — Plain-language rationale for every decision: key factors with impact badges, suggested next steps, and an audit-friendly disclaimer *(new — by Shivani Tripathi)*
 - **AI-Powered Copy** — Dynamic headline and subtext generation optimized for fintech
 - **Waitlist & Demo Request** — Lead capture with contact form integration
 - **Roadmap Timeline** — Q3 Pilot through Q4 Launch milestones
