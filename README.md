@@ -7,6 +7,8 @@ AI-powered credit scoring platform with a multi-agent system for eligibility ass
 ![GenKit](https://img.shields.io/badge/Firebase_GenKit-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
+> **About this repository** — CreditIntel.AI was originally designed and built by [Shailesh Tripathi (@shaileshai)](https://github.com/shaileshai/LoanIQ_AI-Credit-Score). This repository continues that work: maintained and extended by [Shivani Tripathi](https://github.com/shivanitripathi-ai), who added the **LLM Credit-Decision Explainer** — a natural-language explanation layer on top of the multi-agent scoring pipeline.
+
 ## Overview
 
 CreditIntel.AI uses an **agentic AI architecture** where specialized agents collaborate to deliver accurate credit assessments:
@@ -80,9 +82,10 @@ src/
 
 Questions or issues? We're here to help:
 
-- **Issues:** https://github.com/shaileshai/LoanIQ_AI-Credit-Score/issues
-- **Discussions:** https://github.com/shaileshai/LoanIQ_AI-Credit-Score/discussions
+- **Issues:** https://github.com/shivanitripathi-ai/LoanIQ_AI-Credit-Score/issues
+- **Discussions:** https://github.com/shivanitripathi-ai/LoanIQ_AI-Credit-Score/discussions
+- **Original project:** https://github.com/shaileshai/LoanIQ_AI-Credit-Score
 
 ---
 
-Made with ❤️ by Shailesh
+Originally built with ❤️ by [Shailesh Tripathi](https://github.com/shaileshai) · maintained & extended by [Shivani Tripathi](https://github.com/shivanitripathi-ai)
